@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/
+*.log
+.idea/
+.vscode/
+docs/面试保姆级教程.md
+docs/面试口述提纲.md
