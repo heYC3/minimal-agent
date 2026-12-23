@@ -1,7 +1,6 @@
 """Append-only execution trace for one session.
 
-Each event is one JSON line. Interviewers can replay a turn by reading the
-trace file instead of guessing what the loop did.
+Each event is one JSON line, so one turn can be replayed from the trace file.
 """
 
 from __future__ import annotations
